@@ -33,9 +33,9 @@ class _QuizScreenState extends State<QuizScreen> {
                 return GestureDetector(
                   onTap: () {},
                   child: AnswerCard(
-                    question: '',
-                    isSelected: false,
                     currentIndex: index,
+                    question: question.options[index],
+                    isSelected: false,
                     correctAnswerIndex: null,
                     selectedAnswerIndex: null,
                   ),
