@@ -58,7 +58,7 @@ class AnswerCard extends StatelessWidget {
                   Expanded(
                     child: Text(question, style: TextStyle(fontSize: 16)),
                   ),
-                  SizedBox(height: 10),
+                  SizedBox(width: 10),
                   isCorrectAnswer
                       ? buildCorrectIcon()
                       : isWrongAnswer
